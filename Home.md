@@ -1,4 +1,7 @@
-# Encrypted DNS Deployment Initiative  aka EDDI (pronounced ED-EE)
+# Encrypted DNS Deployment Initiative  
+aka EDDI (pronounced ED-EE)
+
+***
 
 The Domain Name System (DNS) is the Internet’s naming protocol, translating names like example.com into the IP addresses of destination servers.  Users rely on the DNS for all they do - from using the web to mobile apps, streaming video, email, and more.  Our goal is to work together to adopt new encrypted DNS standards on a global basis to improve user privacy & security, while also preserving the distributed architecture of DNS operations & administration, maintaining global DNS security and stability, and supporting existing DNS-based technical functions. 
 
@@ -12,7 +15,7 @@ Strive to define and adopt DNS encryption technologies in a manner that ensures 
 Seek to enhance the privacy and security of users, devices and services through the encryption of DNS query and response traffic and other techniques for reducing the disclosure of potentially sensitive information in DNS traffic. 
 Develop best practices, such as in areas that may explore the collection and use of data contained in DNS queries, resolver discovery and selection, and how end user configuration options may be presented. 
 
-## APPROACH
+## Approach
 
 Bring together key players in the implementation ecosystem
 Provide a forum for discussing, sharing, and developing as necessary:
@@ -22,19 +25,17 @@ Technical methods to address the needs of specific types of networks and service
 Cyber-security and malware protections 
 Parental content controls
 
-## OUTPUT & CONSENSUS
+## Output and Concensus
 
 All output, recommendations or best practices are non-binding on participants. We work by IETF-style rough consensus. One of our first tasks will be to work on a charter and technical scope for the group.
 
-HOW TO PARTICIPATE
+## How to Participate
 
-[EDDI Mailing List](https://www.encrypted-dns.org/mailing-list)
+The activity takes place in two places:
 
-The activity takes place in two places: 
+The [EDDI Mailing List](https://www.encrypted-dns.org/mailing-list) and its ([Public List Archive](http://lists.encrypted-dns.org/scripts/wa-ENCDNS.exe?A0=ENCRYPTED-DNS)public archives)
 
-     1. Open discussion on the [EDDI Mailing List](https://www.encrypted-dns.org/mailing-list) ([Public List Archive](http://lists.encrypted-dns.org/scripts/wa-ENCDNS.exe?A0=ENCRYPTED-DNS)public archives)  
-     2. Work Streams in the EDDI GitHub repositories
-
+Work Streams in the EDDI [GitHub repositories] (https://github.com/Encrypted-DNS-Deployment-Initiative)
 
 ***
 
