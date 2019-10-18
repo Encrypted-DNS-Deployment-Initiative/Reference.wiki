@@ -44,7 +44,9 @@ The main web page for EDDI is at https://encrypted-dns.org
 
 ## GitHub 
 
-Encrypted-DNS-Deployment-Initiative https://github.com/Encrypted-DNS-Deployment-Initiative
+[Encrypted DNS Deployment Initiative](https://github.com/Encrypted-DNS-Deployment-Initiative)
+
+[Wiki](https://github.com/Encrypted-DNS-Deployment-Initiative/wiki/EDDI-Home)
 
 ### Reference
 [Reference Information](https://github.com/Encrypted-DNS-Deployment-Initiative/Reference/wiki)
