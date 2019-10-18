@@ -33,9 +33,9 @@ All output, recommendations or best practices are non-binding on participants. W
 
 The activity takes place in two places:
 
-The [EDDI Mailing List](https://www.encrypted-dns.org/mailing-list) and its ([Public List Archive](http://lists.encrypted-dns.org/scripts/wa-ENCDNS.exe?A0=ENCRYPTED-DNS)public archives)
+The [EDDI Mailing List](https://www.encrypted-dns.org/mailing-list) and its ([Public List Archive](http://lists.encrypted-dns.org/scripts/wa-ENCDNS.exe?A0=ENCRYPTED-DNS))
 
-Work Streams in the EDDI [GitHub repositories] (https://github.com/Encrypted-DNS-Deployment-Initiative)
+Work streams in the EDDI [GitHub repositories](https://github.com/Encrypted-DNS-Deployment-Initiative)
 
 ***
 
@@ -46,7 +46,15 @@ The main web page for EDDI is at https://encrypted-dns.org
 
 Encrypted-DNS-Deployment-Initiative https://github.com/Encrypted-DNS-Deployment-Initiative
 
-Reference Information: https://github.com/Encrypted-DNS-Deployment-Initiative/Reference/wiki
+### Reference
+[Reference Information](https://github.com/Encrypted-DNS-Deployment-Initiative/Reference/wiki)
 ### Workstreams
 
-The Domain Name System (DNS) is the Internet’s naming protocol, translating names like example.com into the IP addresses of destination servers.  Users rely on the DNS for all they do - from using the web to mobile apps, streaming video, email, and more.  Our goal is to work together to adopt new encrypted DNS standards on a global basis to improve user privacy & security, while also preserving the distributed architecture of DNS operations & administration, maintaining global DNS security and stability, and supporting existing DNS-based technical functions. Read more here.
+[Brainstorming](https://github.com/Encrypted-DNS-Deployment-Initiative/Workstreams)
+[Testing & Measurement](https://github.com/Encrypted-DNS-Deployment-Initiative/Testing-Measurement)
+[Data Policies](https://github.com/Encrypted-DNS-Deployment-Initiative/Data-Policies)
+[Use Cases](https://github.com/Encrypted-DNS-Deployment-Initiative/Use-Cases)
+[Canary Domains Conflict Detection](https://github.com/Encrypted-DNS-Deployment-Initiative/Canary-Domains-Conflict-Detection)
+
+### Organizing
+[Organizing](https://github.com/Encrypted-DNS-Deployment-Initiative/Organization)
