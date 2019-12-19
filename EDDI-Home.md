@@ -31,11 +31,13 @@ All output, recommendations or best practices are non-binding on participants. W
 
 ## How to Participate
 
-The activity takes place in two places:
+The activity takes place in:
 
 The [EDDI Mailing List](https://www.encrypted-dns.org/mailing-list) and its ([Public List Archive](http://lists.encrypted-dns.org/scripts/wa-ENCDNS.exe?A0=ENCRYPTED-DNS))
 
 Work streams in the EDDI [GitHub repositories](https://github.com/Encrypted-DNS-Deployment-Initiative)
+
+[EDDI Meetups](https://www.encrypted-dns.org/events) which are scheduled in a variety of locations often to conincide with other industry events such as DNS-OARC, IETF etc.
 
 ***
 
